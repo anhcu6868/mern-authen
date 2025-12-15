@@ -1,0 +1,15 @@
+.headerNavbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 25px 80px;
+    z-index: 999;
+}
+
+.NavBtnLogin {
+    border-radius: 50px;
+    text-align: center;
+    padding-left: 25px;
+    
+}
+

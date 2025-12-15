@@ -1,0 +1,53 @@
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center; // Canh giữa theo chiều ngang
+    justify-content: center; // Canh giữa theo chiều dọc
+    height: 250px; 
+    gap: 10px; // Khoảng cách giữa các phần tử
+
+  }
+  
+  .robot {
+    width: 150px; // Kích thước robot
+    animation: floating 3s infinite ease-in-out; // Hiệu ứng bay lên xuống
+    
+  }
+  
+  .heyDev {
+    font-size: 30px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px; // Khoảng cách giữa chữ và icon
+  }
+  
+  .handWave {
+    width: 30px; // Kích thước hình vẫy tay
+    animation: wave 1.5s infinite ease-in-out; // Hiệu ứng vẫy tay
+  }
+  
+  .wellcome {
+    font-size: 54px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  @keyframes floating {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
+  @keyframes wave {
+    0%, 100% {
+      transform: rotate(0deg);
+    }
+    50% {
+      transform: rotate(20deg);
+    }
+  }
+  

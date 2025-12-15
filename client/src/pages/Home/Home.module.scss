@@ -1,0 +1,8 @@
+.home {
+    background-image: url(../../assets/bg_img.png);
+    background-size: cover;
+    background-size: cover; /* Đảm bảo hình nền lấp đầy */
+     background-position: center; /* Căn chỉnh hình nền */
+    background-repeat: no-repeat; /* Không lặp lại hình nền */
+    min-height: 100vh; /* Đảm bảo chiều cao của trang luôn là 100% chiều cao màn hình */
+}

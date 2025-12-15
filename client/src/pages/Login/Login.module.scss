@@ -1,0 +1,38 @@
+.login {
+    position: relative;
+    width: 100vw; // Chiếm toàn bộ chiều rộng màn hình
+    height: 100vh; // Chiếm toàn bộ chiều cao màn hình
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom right, #bfdbfe, #c084fc); // from-blue-200 to-purple-400
+
+}
+
+.loginLogo {
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    cursor: pointer;
+}
+
+form {
+    width: 500px;
+    
+}
+
+.alreadyAccount {
+    color: black; /* text-gray-400 */
+    text-align: center;
+    font-size: 0.75rem; /* text-xs = 12px */
+    margin-top: 1rem; /* mt-4 */
+    font-size: medium;
+}
+
+.loginHere {
+    color: #60a5fa; /* text-blue-400 */
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: medium;
+}
